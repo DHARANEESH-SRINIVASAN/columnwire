@@ -21,7 +21,7 @@ body:
     id: versions
     attributes:
       label: Versions
-      placeholder: Columnwire 0.1.0, Spring Boot 4.1.2, JDK 21, apache-arrow 21.2.0, Chrome 142
+      placeholder: Columnwire 0.1.0, Spring Boot 4.2.0, JDK 21, apache-arrow 21.2.0, Chrome 142
     validations:
       required: true
   - type: textarea
